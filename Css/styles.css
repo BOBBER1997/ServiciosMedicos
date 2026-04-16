@@ -1,0 +1,69 @@
+body{
+    background: #f4faff;
+    font-family: Arial;
+    color: #333;
+}
+
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+h2{
+    color: #3E8DC2;
+}
+
+form{
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+input, select, button{
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+button{
+    background: #3E8DC2;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #1C4159;
+}
+
+.table{
+    margin-top: 20px;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th{
+    background: #3E8DC2;
+    color: white;
+}
+
+.table td, .table th{
+    padding: 10px;
+}
+
+.delete-btn{
+    background: #3E8DC2;
+    color: white;
+    border: none;
+    padding: 5px;
+    cursor: pointer;
+    
+}
+.delete-btn:hover {
+    background: red;
+  
+}
